@@ -28,4 +28,10 @@ python setup.py build
 python setup.py install
 ```
 
-If you get an error when running python setup.py build, it probably means that your path has not been set correctly. Should these instructions not work, or if you have improvements to suggest, you are encouraged to open an issue on this repository.
+If you get an error when running python setup.py build, it probably means that your path has not been set correctly. The easiest way to test that it is installed is to open a python terminal and type the following:
+```python
+from ale_python_interface import ALEInterface
+```
+If this produces no errors, then it is installed correctly. Additionally, there are example programs in the /examples directory that can be ran.
+
+Should these instructions not work, or if you have improvements to suggest, you are encouraged to open an issue on this repository.
