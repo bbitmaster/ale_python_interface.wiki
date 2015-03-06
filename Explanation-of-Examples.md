@@ -1,6 +1,6 @@
 The ale_python_interface contains several demonstration programs in the /examples directory.
 
-Please read through the code for these examples to learn how to use this interface.
+The user is encouraged to run these examples as well as read through the code to learn how to use this interface.
 
 **ale_python_test1.py** This is a direct port to python of the shared library example from ALE provided in doc/examples/sharedLibraryInterfaceExample.cpp
 
