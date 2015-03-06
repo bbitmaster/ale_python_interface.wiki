@@ -18,7 +18,7 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:<PATH-TO_ARCADE-LEARNING-ENVIRONMENT>/
 export LIBRARY_PATH=$LIBRARY_PATH:<PATH-TO_ARCADE-LEARNING-ENVIRONMENT>/
 export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:<PATH-TO_ARCADE-LEARNING-ENVIRONMENT>/src/
 ```
-Where **\<PATH-TO_ARCADE-LEARNING-ENVIRONMENT\>** is the full path name to the location where the arcade learning environment was compiled (where the libale.so file can be found).
+Where **\<PATH-TO_ARCADE-LEARNING-ENVIRONMENT\>** is the full path name to the location where the arcade learning environment was compiled (where the libale.so file can be found). You must replace this text with the correct path.
 
 Once the environment variables for the paths have been set up, the ale_python_interface can be installed. To build ale_python_interface, first clone the repository
 ```bash
