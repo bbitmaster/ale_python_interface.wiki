@@ -44,7 +44,7 @@ for episode in range(10):
 ###Reading RAM and the Screen Data
 To retrieve RAM data from the game and/or screen data, it was decided for performance reasons that it should be placed in a numpy array that you create. This numpy array should have a particular format that will be explained.
 
-For RAM, the numpy array **MUST** be uint8, with a size equal to the value returned by get_ram(). This can be performed via the following
+For RAM, the numpy array **MUST** be a 1d uint8 array, with a size equal to the value returned by get_ram(). This can be performed via the following
 ```python
 ram_size = ale.getRAMSize()
 ram = np.zeros((ram_size),dtype=np.uint8)
