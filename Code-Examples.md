@@ -28,7 +28,7 @@ Some games may not use all actions for all combinations of control inputs, for e
 ```python
 minimal_actions = ale.getMinimalActionSet()
 ```
-Finally, reset_game() can be used to reset the game, act(action) can be used to perform the next action and game_over() is a function that returns True when the game is in it's terminal state. These can all be used to create a loop that takes random actions until the game ends like so:
+Finally, reset_game() can be used to reset the game, act(action) can be used to perform the next action and game_over() is a function that returns True when the game is in it's terminal state. These can all be used to create a loop that takes random actions until the game ends like so (This code shown is from ale_python_test1.py):
 ```python
 for episode in range(10):
     total_reward = 0.0
@@ -39,5 +39,5 @@ for episode in range(10):
     print("Episode " + str(episode) + " ended with score: " + str(total_reward))
     ale.reset_game()
 ```
-This code shown is from ale_python_test1.py
+
 
