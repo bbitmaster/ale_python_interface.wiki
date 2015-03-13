@@ -10,6 +10,6 @@ Index:
 2. [Explanation of Example Programs](wiki/Explanation-of-Examples)
 
   An explanation of the example programs provided in /examples
-3. [Code Tutorial](wiki/Code-Tutorial):
+3. [Code Tutorial](wiki/Code-Tutorial)
 
   A quick-start tutorial for using the python ale interface
