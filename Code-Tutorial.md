@@ -63,7 +63,6 @@ After creating the array, it can be filled with RGB values via:
 ```python
 ale.getScreenRGB(screen_data)
 ```
-Note: Again I will reiterate, the getScreenRGB function may overwrite random memory if a proper numpy array is not provided.
 
 There is also a function to get the raw atari pallete values, it takes a numpy array of uint8's and can be invoked like so
 ```python
@@ -71,6 +70,7 @@ There is also a function to get the raw atari pallete values, it takes a numpy a
 screen_data = np.zeros(screen_width*screen_height,dtype=np.uint8)
 ale.getScreen(screen_data)
 ```
+**Note: Again I will reiterate, the getRAM(), getScreenRGB(), and getScreen() functions may overwrite random memory if a proper numpy array is not provided.**
 
-Note the example program ale_python_test_pygame_player.py contains a demonstration that uses pygame. This demo allows the player to play using keyboard input from the arrow keys and the 'z' key to fire. Refer to the code in this demonstration for an example of how to use the getScreenRGB() function in a way that places it directly into a pygame buffer for rendering, should you wish to do so.
+The example program ale_python_test_pygame_player.py contains a demonstration that uses pygame. This demo allows the player to play using keyboard input from the arrow keys and the 'z' key to fire. Refer to the code in this demonstration for an example of how to use the getScreenRGB() function in a way that places it directly into a pygame buffer for rendering, should you wish to do so.
 
