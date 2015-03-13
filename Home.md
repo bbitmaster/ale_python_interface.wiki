@@ -5,7 +5,6 @@ This wiki will provide installation instructions, as well as a short tutorial on
 Index:
 
 1. [Installation Instructions](wiki/Installation-Instructions)
-
   Installation instructions for this package
 2. [Explanation of Example Programs](wiki/Explanation-of-Examples)
 
