@@ -1,7 +1,7 @@
 ##ALE Python Interface Code Tutorial
 The ALE Python Interface is simply a wrapper for the Arcade Learning Environment interface. It is suggested that you read the manual contained in the Arcade Learning Environment, and also refer to ale_interface.hpp contained within the arcade learning environment source code. This header file contains the C++ API, which is simply wrapped in python. It also contains very useful comments.
 
-This wiki page will walk through code similar to what is found under the test programs in the /examples directory.
+This wiki page provides a quick walk through, to get you started. The code shown here is similar to what is found under the test programs in the /examples directory.
 
 ###Basic Usage
 ```python
