@@ -1,5 +1,43 @@
 The ALE Python Interface is simply a wrapper for the arcade learning environment interface. It is suggested that you read the manual contained in the arcade learning environment, and also refer to ale_interface.hpp contained within the arcade learning environment. This header file contains the C++ API, which is simply wrapped in python. It also contains very useful comments.
 
-This wiki page will walk through the example program ale_python_test1.py
+This wiki page will walk through code similar to what is found under the test programs in the /examples directory.
 
 ```python
+from ale_python_interface import ALEInterface
+```
+This imports the ale python interface class, the first thing we must do is declare an object instance of this class
+```python
+ale = ALEInterface()
+```
+Next, any parameters you wish to set can be set via the "set" function. These are all internal parameters, and they appear to be documented in the arcade learning environment manual in the "Command Line Arguments" section. For example, to set the frame_skip to 4 so that the arcade learning environment executes 4 frames per step, simply use
+```python
+ale.set("frame_skip",4)
+```
+
+To set the random seed, use
+```python
+ale.set("random_seed",123)
+```
+
+Once the options you need have been set, a ROM must be loaded, this can be done via (for example):
+```python
+ale.loadROM("pong.bin")
+```
+
+Some games may not use all actions for all combinations of control inputs, for example, pong only uses 2 directions and the fire buttons. To get the action set the current game uses, returned as a numpy array, simply call:
+```python
+minimal_actions = ale.getMinimalActionSet()
+```
+Finally, reset_game() can be used to reset the game, act(action) can be used to perform the next action and game_over() is a function that returns True when the game is in it's terminal state. These can all be used to create a loop that takes random actions until the game ends like so:
+```python
+for episode in range(10):
+    total_reward = 0.0
+    while not ale.game_over():
+        a = legal_actions[np.random.randint(legal_actions.size)]
+        reward = ale.act(a);
+        total_reward += reward
+    print("Episode " + str(episode) + " ended with score: " + str(total_reward))
+    ale.reset_game()
+```
+This code shown is from ale_python_test1.py
+
