@@ -5,8 +5,8 @@ This wiki will provide installation instructions, as well as a short tutorial on
 Index:
 
 1. [Installation Instructions](wiki/Installation-Instructions)
-    Installation instructions for this package
+    >Installation instructions for this package
 2. [Explanation of Example Programs](wiki/Explanation-of-Examples)
-    An explanation of the example programs provided in /examples
+    >An explanation of the example programs provided in /examples
 3. [Code Tutorial](wiki/Code-Tutorial)
-    A quick-start tutorial for using the python ale interface
+    >A quick-start tutorial for using the python ale interface
