@@ -1,4 +1,5 @@
-The ALE Python Interface is simply a wrapper for the arcade learning environment interface. It is suggested that you read the manual contained in the arcade learning environment, and also refer to ale_interface.hpp contained within the arcade learning environment. This header file contains the C++ API, which is simply wrapped in python. It also contains very useful comments.
+##ALE Python Interface Code Tutorial
+The ALE Python Interface is simply a wrapper for the Arcade Learning Environment interface. It is suggested that you read the manual contained in the Arcade Learning Environment, and also refer to ale_interface.hpp contained within the arcade learning environment source code. This header file contains the C++ API, which is simply wrapped in python. It also contains very useful comments.
 
 This wiki page will walk through code similar to what is found under the test programs in the /examples directory.
 
@@ -28,7 +29,7 @@ Some games may not use all actions for all combinations of control inputs, for e
 ```python
 minimal_actions = ale.getMinimalActionSet()
 ```
-Finally, reset_game() can be used to reset the game, act(action) can be used to perform the next action and game_over() is a function that returns True when the game is in it's terminal state. These can all be used to create a loop that takes random actions until the game ends like so (This code shown is from ale_python_test1.py):
+To begin executing the game, reset_game() can be used to reset the game, act(action) can be used to perform the next action and game_over() is a function that returns True when the game is in it's terminal state. These can all be used to create a loop that takes random actions until the game ends like so (This code shown is from ale_python_test1.py):
 ```python
 for episode in range(10):
     total_reward = 0.0
