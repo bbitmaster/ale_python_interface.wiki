@@ -28,7 +28,9 @@ python setup.py build
 python setup.py install
 ```
 
-If you get an error when running python setup.py build, it probably means that your path has not been set correctly. The easiest way to test that it is installed is to open a python terminal and type the following:
+If you get an error when running python setup.py build, it probably means that your path has not been set correctly.
+
+Once installation is complete, the easiest way to test that it is properly installed is to open a python terminal and type the following:
 ```python
 from ale_python_interface import ALEInterface
 ```
